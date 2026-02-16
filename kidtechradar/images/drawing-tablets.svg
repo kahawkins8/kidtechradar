@@ -1,0 +1,44 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f0f4f8"/>
+
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="tabletGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f0ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5e6ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="penGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c44569;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Tablet body -->
+  <rect x="200" y="100" width="300" height="220" rx="20" fill="url(#tabletGradient)" stroke="#2c3e50" stroke-width="3"/>
+
+  <!-- Tablet screen -->
+  <rect x="215" y="115" width="270" height="190" rx="12" fill="#ffffff" stroke="#34495e" stroke-width="2"/>
+
+  <!-- Home button -->
+  <circle cx="350" cy="340" r="8" fill="#34495e"/>
+
+  <!-- Stylus pen -->
+  <g transform="translate(520, 150) rotate(-35)">
+    <!-- Pen barrel -->
+    <rect x="0" y="0" width="15" height="120" rx="7" fill="url(#penGradient)"/>
+    <!-- Pen tip -->
+    <path d="M 7 120 L 5 140 L 9 140 Z" fill="#333"/>
+  </g>
+
+  <!-- Colorful art strokes flowing from pen -->
+  <path d="M 530 270 Q 480 250 450 200" stroke="#2196F3" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 545 275 Q 510 240 480 180" stroke="#FF1493" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 555 280 Q 540 250 520 190" stroke="#00BCD4" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M 535 260 Q 490 230 460 150" stroke="#9C27B0" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- Decorative circles for brush strokes -->
+  <circle cx="420" cy="190" r="12" fill="#FF1493" opacity="0.6"/>
+  <circle cx="450" cy="160" r="10" fill="#2196F3" opacity="0.6"/>
+  <circle cx="480" cy="140" r="8" fill="#00BCD4" opacity="0.6"/>
+</svg>

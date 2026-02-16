@@ -1,0 +1,51 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#e3f2fd"/>
+
+  <!-- Defs for gradients -->
+  <defs>
+    <linearGradient id="tabletBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e88e5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d47a1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Tablet body -->
+  <rect x="250" y="80" width="300" height="250" rx="25" fill="url(#tabletBody)" stroke="#0d47a1" stroke-width="3"/>
+
+  <!-- Tablet screen with app interface -->
+  <rect x="270" y="100" width="260" height="210" rx="15" fill="#ffffff"/>
+
+  <!-- Colorful app grid on screen -->
+  <rect x="285" y="115" width="55" height="55" rx="8" fill="#FF6B6B"/>
+  <rect x="355" y="115" width="55" height="55" rx="8" fill="#4ECDC4"/>
+  <rect x="425" y="115" width="55" height="55" rx="8" fill="#FFE66D"/>
+
+  <rect x="285" y="185" width="55" height="55" rx="8" fill="#95E1D3"/>
+  <rect x="355" y="185" width="55" height="55" rx="8" fill="#F38181"/>
+  <rect x="425" y="185" width="55" height="55" rx="8" fill="#AA96DA"/>
+
+  <!-- Simple icons in app tiles -->
+  <circle cx="312.5" cy="142.5" r="12" fill="#ffffff" opacity="0.8"/>
+  <circle cx="382.5" cy="142.5" r="12" fill="#ffffff" opacity="0.8"/>
+  <circle cx="452.5" cy="142.5" r="12" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Home button -->
+  <circle cx="400" cy="350" r="10" fill="#ffffff"/>
+
+  <!-- Stars around tablet -->
+  <g id="star">
+    <path d="M 150 120 L 155 135 L 171 135 L 158 145 L 163 160 L 150 150 L 137 160 L 142 145 L 129 135 L 145 135 Z" fill="#FFD700"/>
+  </g>
+
+  <use href="#star" transform="translate(50, 0)"/>
+  <use href="#star" transform="translate(100, 20)"/>
+  <use href="#star" transform="translate(-50, 80)"/>
+  <use href="#star" transform="translate(600, 60)"/>
+  <use href="#star" transform="translate(650, 150)"/>
+  <use href="#star" transform="translate(620, 220)"/>
+
+  <!-- Decorative stars (smaller) -->
+  <polygon points="680,100 683,107 691,107 685,112 688,119 680,114 672,119 675,112 669,107 677,107" fill="#FFD700"/>
+  <polygon points="120,280 122,285 128,285 123,289 125,294 120,290 115,294 117,289 112,285 118,285" fill="#FFD700"/>
+</svg>

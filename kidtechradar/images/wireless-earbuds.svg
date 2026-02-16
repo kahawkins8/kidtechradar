@@ -1,0 +1,67 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#e0f7fa"/>
+
+  <!-- Defs for gradients -->
+  <defs>
+    <linearGradient id="earbud" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00bcd4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0097a7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="earbud2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff7043;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e64a19;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left earbud -->
+  <g>
+    <!-- Earbud shell -->
+    <circle cx="280" cy="200" r="40" fill="url(#earbud)" stroke="#0097a7" stroke-width="2"/>
+    <!-- Earbud tip -->
+    <ellipse cx="280" cy="245" rx="20" ry="25" fill="#0097a7"/>
+    <!-- Highlight -->
+    <circle cx="265" cy="185" r="15" fill="#b2ebf2" opacity="0.6"/>
+  </g>
+
+  <!-- Right earbud -->
+  <g>
+    <!-- Earbud shell -->
+    <circle cx="520" cy="200" r="40" fill="url(#earbud2)" stroke="#e64a19" stroke-width="2"/>
+    <!-- Earbud tip -->
+    <ellipse cx="520" cy="245" rx="20" ry="25" fill="#e64a19"/>
+    <!-- Highlight -->
+    <circle cx="505" cy="185" r="15" fill="#ffab91" opacity="0.6"/>
+  </g>
+
+  <!-- Connection line between earbuds -->
+  <path d="M 320 200 Q 400 150 480 200" stroke="#4CAF50" stroke-width="3" fill="none" stroke-dasharray="8,4"/>
+
+  <!-- Music notes -->
+  <g id="note">
+    <circle cx="0" cy="0" r="4" fill="#2196F3"/>
+    <line x1="0" y1="-4" x2="0" y2="-25" stroke="#2196F3" stroke-width="2"/>
+    <path d="M 0 -25 Q 15 -20 15 -10" stroke="#2196F3" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Music notes floating around -->
+  <use href="#note" transform="translate(350, 100)"/>
+  <use href="#note" transform="translate(450, 110)"/>
+  <use href="#note" transform="translate(300, 120)"/>
+  <use href="#note" transform="translate(500, 90)"/>
+
+  <!-- Sound waves - left side -->
+  <circle cx="180" cy="200" r="30" fill="none" stroke="#00bcd4" stroke-width="3" opacity="0.7"/>
+  <circle cx="160" cy="200" r="50" fill="none" stroke="#00bcd4" stroke-width="2" opacity="0.4"/>
+
+  <!-- Sound waves - right side -->
+  <circle cx="620" cy="200" r="30" fill="none" stroke="#ff7043" stroke-width="3" opacity="0.7"/>
+  <circle cx="640" cy="200" r="50" fill="none" stroke="#ff7043" stroke-width="2" opacity="0.4"/>
+
+  <!-- Sound wave emanations -->
+  <path d="M 200 200 L 240 200" stroke="#00bcd4" stroke-width="2" opacity="0.6"/>
+  <path d="M 600 200 L 560 200" stroke="#ff7043" stroke-width="2" opacity="0.6"/>
+
+  <!-- Decorative music symbols -->
+  <text x="400" y="320" font-size="24" fill="#2196F3" opacity="0.3" text-anchor="middle">♪ ♫ ♪</text>
+</svg>

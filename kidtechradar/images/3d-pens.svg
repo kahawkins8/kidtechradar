@@ -1,0 +1,62 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#fff3e0"/>
+
+  <!-- Defs for gradients -->
+  <defs>
+    <linearGradient id="penBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9800;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e65100;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="nozzle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffb74d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6f00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 3D Pen body -->
+  <g transform="translate(300, 200) rotate(-25)">
+    <!-- Main barrel -->
+    <rect x="0" y="0" width="20" height="180" rx="10" fill="url(#penBody)" stroke="#e65100" stroke-width="2"/>
+
+    <!-- Grip texture lines -->
+    <line x1="5" y1="60" x2="15" y2="60" stroke="#cc5d00" stroke-width="1" opacity="0.5"/>
+    <line x1="5" y1="90" x2="15" y2="90" stroke="#cc5d00" stroke-width="1" opacity="0.5"/>
+    <line x1="5" y1="120" x2="15" y2="120" stroke="#cc5d00" stroke-width="1" opacity="0.5"/>
+
+    <!-- Tip/Nozzle -->
+    <path d="M 5 180 L 10 210 L 15 180 Z" fill="url(#nozzle)" stroke="#ff6f00" stroke-width="1"/>
+  </g>
+
+  <!-- Colorful 3D printed star emerging from pen tip -->
+  <!-- Star layers for 3D effect -->
+  <g transform="translate(500, 150)">
+    <!-- Back layer (shadow) -->
+    <polygon points="0,-50 12,-18 48,-18 18,12 30,44 0,14 -30,44 -18,12 -48,-18 -12,-18" fill="#FFB300" opacity="0.6"/>
+
+    <!-- Main star -->
+    <polygon points="0,-60 15,-22 60,-22 25,18 40,56 0,20 -40,56 -25,18 -60,-22 -15,-22" fill="#FFD700"/>
+
+    <!-- Front highlight -->
+    <polygon points="0,-60 8,-35 25,-22 15,-28 20,-50" fill="#FFEB3B" opacity="0.8"/>
+
+    <!-- Star glow effect -->
+    <circle cx="0" cy="0" r="75" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.3"/>
+  </g>
+
+  <!-- Additional floating shapes (3D printed elements) -->
+  <!-- Cube -->
+  <g transform="translate(200, 280)">
+    <rect x="0" y="0" width="40" height="40" fill="#FFA726"/>
+    <polygon points="40,0 60,15 60,55 40,40" fill="#FF7043"/>
+    <polygon points="0,40 20,55 60,55 40,40" fill="#FF5722"/>
+  </g>
+
+  <!-- Sphere -->
+  <circle cx="650" cy="300" r="25" fill="#FFC107"/>
+  <circle cx="665" cy="290" r="10" fill="#FFEB3B" opacity="0.7"/>
+
+  <!-- Decorative elements - smaller stars -->
+  <polygon points="150,80 153,88 161,88 155,92 158,101 150,97 142,101 145,92 139,88 147,88" fill="#FFD700"/>
+  <polygon points="700,120 702,126 708,126 704,130 706,136 700,132 694,136 696,130 692,126 698,126" fill="#FFD700"/>
+</svg>

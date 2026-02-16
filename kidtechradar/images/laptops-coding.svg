@@ -1,0 +1,63 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bg-gradient)"/>
+
+  <!-- Laptop Base -->
+  <rect x="200" y="200" width="320" height="15" rx="8" fill="#1f2937"/>
+
+  <!-- Laptop Screen -->
+  <rect x="180" y="80" width="360" height="130" rx="15" fill="#0f172a"/>
+  <rect x="190" y="90" width="340" height="110" rx="10" fill="#1e293b"/>
+
+  <!-- Code on Screen - Left Side -->
+  <text x="210" y="115" font-family="monospace" font-size="16" fill="#10b981" font-weight="bold">{'</text>
+  <text x="240" y="115" font-family="monospace" font-size="14" fill="#06b6d4">function</text>
+
+  <!-- Code on Screen - Middle -->
+  <text x="210" y="140" font-family="monospace" font-size="16" fill="#fbbf24">[</text>
+  <text x="235" y="140" font-family="monospace" font-size="14" fill="#ec4899">code</text>
+  <text x="310" y="140" font-family="monospace" font-size="16" fill="#fbbf24">]</text>
+
+  <!-- Code on Screen - Right Side -->
+  <text x="210" y="165" font-family="monospace" font-size="16" fill="#10b981">{'</text>
+  <text x="240" y="165" font-family="monospace" font-size="14" fill="#06b6d4">return</text>
+
+  <!-- Coffee Cup - Left Side -->
+  <ellipse cx="150" cy="280" rx="30" ry="25" fill="#92400e"/>
+  <rect x="125" y="260" width="50" height="45" rx="8" fill="#b45309" opacity="0.8"/>
+  <path d="M 180 270 Q 195 265, 195 280 Q 195 295, 180 290" stroke="#92400e" stroke-width="5" fill="none"/>
+
+  <!-- Coffee Inside -->
+  <rect x="130" y="265" width="40" height="30" fill="#78350f" rx="5"/>
+
+  <!-- Coffee Steam -->
+  <path d="M 145 265 Q 140 250, 145 235" stroke="#d4a574" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 160 265 Q 155 250, 160 235" stroke="#d4a574" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Pencil - Right Side -->
+  <rect x="580" y="240" width="12" height="110" rx="6" fill="#fbbf24"/>
+  <polygon points="586,350 592,350 586,365" fill="#ec4899"/>
+  <rect x="580" y="235" width="12" height="8" fill="#ec4899"/>
+  <line x1="582" y1="260" x2="594" y2="260" stroke="#1f2937" stroke-width="2"/>
+  <line x1="582" y1="280" x2="594" y2="280" stroke="#1f2937" stroke-width="2"/>
+  <line x1="582" y1="300" x2="594" y2="300" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Decorative Code Brackets -->
+  <text x="650" y="130" font-family="monospace" font-size="40" fill="#10b981" opacity="0.3">&lt;</text>
+  <text x="680" y="130" font-family="monospace" font-size="40" fill="#06b6d4" opacity="0.3">&gt;</text>
+
+  <!-- Floating Code Elements -->
+  <rect x="90" y="120" width="50" height="35" rx="6" fill="#06b6d4" opacity="0.2"/>
+  <text x="100" y="145" font-family="monospace" font-size="12" fill="#06b6d4">code</text>
+
+  <rect x="670" y="280" width="50" height="35" rx="6" fill="#10b981" opacity="0.2"/>
+  <text x="680" y="305" font-family="monospace" font-size="12" fill="#10b981">build</text>
+</svg>

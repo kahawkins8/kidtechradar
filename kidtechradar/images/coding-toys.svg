@@ -1,0 +1,73 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#e8f5e9"/>
+
+  <!-- Defs for gradients -->
+  <defs>
+    <linearGradient id="robotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#26c6da;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00838f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="headGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4db6ac;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00695c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Path/Maze background -->
+  <path d="M 150 280 L 250 280 L 250 200 L 350 200 L 350 300 L 450 300 L 450 180 L 550 180" stroke="#4CAF50" stroke-width="30" fill="none" stroke-linecap="round"/>
+
+  <!-- Robot body -->
+  <rect x="320" y="200" width="80" height="100" rx="8" fill="url(#robotGradient)" stroke="#00695c" stroke-width="2"/>
+
+  <!-- Robot head -->
+  <rect x="330" y="160" width="60" height="60" rx="5" fill="url(#headGradient)" stroke="#00695c" stroke-width="2"/>
+
+  <!-- Robot eyes -->
+  <circle cx="345" cy="180" r="6" fill="#ffffff"/>
+  <circle cx="375" cy="180" r="6" fill="#ffffff"/>
+  <circle cx="347" cy="182" r="3" fill="#333"/>
+  <circle cx="377" cy="182" r="3" fill="#333"/>
+
+  <!-- Robot smile -->
+  <path d="M 350 195 Q 360 200 370 195" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Robot antenna -->
+  <line x1="360" y1="160" x2="360" y2="130" stroke="#00695c" stroke-width="3"/>
+  <circle cx="360" cy="125" r="6" fill="#FF5722"/>
+
+  <!-- Directional arrows on path -->
+  <!-- Arrow 1 (right) -->
+  <g transform="translate(200, 280)">
+    <polygon points="0,-15 30,0 0,15" fill="#FF5722"/>
+  </g>
+
+  <!-- Arrow 2 (up) -->
+  <g transform="translate(250, 240)">
+    <polygon points="-15,0 0,-30 15,0" fill="#9C27B0"/>
+  </g>
+
+  <!-- Arrow 3 (right) -->
+  <g transform="translate(300, 200)">
+    <polygon points="0,-15 30,0 0,15" fill="#FF5722"/>
+  </g>
+
+  <!-- Arrow 4 (down) -->
+  <g transform="translate(350, 250)">
+    <polygon points="-15,0 0,30 15,0" fill="#9C27B0"/>
+  </g>
+
+  <!-- Arrow 5 (right) -->
+  <g transform="translate(400, 300)">
+    <polygon points="0,-15 30,0 0,15" fill="#FF5722"/>
+  </g>
+
+  <!-- Arrow 6 (up) -->
+  <g transform="translate(450, 240)">
+    <polygon points="-15,0 0,-30 15,0" fill="#9C27B0"/>
+  </g>
+
+  <!-- Decorative elements -->
+  <circle cx="550" cy="160" r="20" fill="#4CAF50" opacity="0.5"/>
+  <polygon points="550,140 560,170 540,170" fill="#8BC34A"/>
+</svg>

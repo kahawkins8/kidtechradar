@@ -1,0 +1,104 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#15803d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bg-gradient)"/>
+
+  <!-- Large Red Gift Box - Center -->
+  <rect x="300" y="140" width="200" height="180" rx="8" fill="#dc2626"/>
+
+  <!-- Gold Ribbon - Horizontal -->
+  <rect x="300" y="225" width="200" height="20" fill="#fbbf24"/>
+
+  <!-- Gold Ribbon - Vertical -->
+  <rect x="395" y="140" width="20" height="180" fill="#fbbf24"/>
+
+  <!-- Bow Top -->
+  <ellipse cx="375" cy="125" rx="20" ry="25" fill="#fbbf24"/>
+  <ellipse cx="425" cy="125" rx="20" ry="25" fill="#fbbf24"/>
+  <circle cx="400" cy="125" r="15" fill="#f59e0b"/>
+
+  <!-- Gift Label on Box -->
+  <rect x="330" y="200" width="140" height="40" rx="4" fill="#fff"/>
+  <text x="400" y="225" font-family="Arial, sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">TECH</text>
+
+  <!-- Left Green Gift Box - Smaller -->
+  <rect x="150" y="220" width="110" height="110" rx="6" fill="#15803d"/>
+
+  <!-- Gold Bow Left -->
+  <ellipse cx="165" cy="200" rx="12" ry="15" fill="#fbbf24"/>
+  <ellipse cx="195" cy="200" rx="12" ry="15" fill="#fbbf24"/>
+  <circle cx="180" cy="200" r="8" fill="#f59e0b"/>
+
+  <!-- Headphones Peeking Out - Left -->
+  <g transform="translate(170, 270)">
+    <circle cx="0" cy="0" r="12" fill="#3b82f6"/>
+    <path d="M -15 0 Q -15 -10, 0 -10" stroke="#3b82f6" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 15 0 Q 15 -10, 0 -10" stroke="#3b82f6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Blue Gift Box -->
+  <rect x="540" y="220" width="110" height="110" rx="6" fill="#1e40af"/>
+
+  <!-- Gold Bow Right -->
+  <ellipse cx="555" cy="200" rx="12" ry="15" fill="#fbbf24"/>
+  <ellipse cx="585" cy="200" rx="12" ry="15" fill="#fbbf24"/>
+  <circle cx="570" cy="200" r="8" fill="#f59e0b"/>
+
+  <!-- Tablet Peeking Out - Right -->
+  <rect x="545" y="260" width="50" height="65" rx="4" fill="#06b6d4"/>
+  <rect x="548" y="263" width="44" height="56" fill="#22d3ee"/>
+  <circle cx="570" cy="318" r="3" fill="#0f172a"/>
+
+  <!-- Small Yellow Gift Box - Bottom -->
+  <rect x="370" y="330" width="60" height="60" rx="4" fill="#fbbf24"/>
+
+  <!-- Gold Ribbon Yellow Box -->
+  <rect x="370" y="355" width="60" height="8" fill="#f59e0b"/>
+  <rect x="395" y="330" width="8" height="60" fill="#f59e0b"/>
+
+  <!-- Small Bow Yellow -->
+  <ellipse cx="383" cy="318" rx="8" ry="10" fill="#f59e0b"/>
+  <ellipse cx="403" cy="318" rx="8" ry="10" fill="#f59e0b"/>
+  <circle cx="393" cy="318" r="5" fill="#dc2626"/>
+
+  <!-- Robot Arm Peeking - Yellow Box -->
+  <g transform="translate(405, 375)">
+    <rect x="0" y="-5" width="35" height="10" rx="5" fill="#ef4444"/>
+    <circle cx="35" cy="0" r="7" fill="#f97316"/>
+    <path d="M 35 0 L 50 -10" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Holly Decoration - Top Left -->
+  <g transform="translate(120, 80)">
+    <circle cx="0" cy="0" r="6" fill="#15803d"/>
+    <circle cx="8" cy="-3" r="6" fill="#15803d"/>
+    <circle cx="-8" cy="-3" r="6" fill="#15803d"/>
+    <circle cx="-3" cy="8" r="4" fill="#dc2626"/>
+    <circle cx="3" cy="8" r="4" fill="#dc2626"/>
+  </g>
+
+  <!-- Holly Decoration - Bottom Right -->
+  <g transform="translate(680, 320)">
+    <circle cx="0" cy="0" r="6" fill="#15803d"/>
+    <circle cx="8" cy="-3" r="6" fill="#15803d"/>
+    <circle cx="-8" cy="-3" r="6" fill="#15803d"/>
+    <circle cx="-3" cy="8" r="4" fill="#dc2626"/>
+    <circle cx="3" cy="8" r="4" fill="#dc2626"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g transform="translate(280, 100)">
+    <polygon points="0,-8 2,-2 8,-1 3,3 4,9 0,5 -4,9 -3,3 -8,-1 -2,-2" fill="#fbbf24"/>
+  </g>
+
+  <g transform="translate(500, 320)">
+    <polygon points="0,-8 2,-2 8,-1 3,3 4,9 0,5 -4,9 -3,3 -8,-1 -2,-2" fill="#fbbf24"/>
+  </g>
+</svg>
